@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "nombre": "Camiseta",
+    "precio": 20000,
+    "stock": 50
+  },
+  {
+    "id": 2,
+    "nombre": "Zapatillas",
+    "precio": 150000,
+    "stock": 30
+  },
+  {
+    "id": 3,
+    "nombre": "Pantalón",
+    "precio": 80000,
+    "stock": 40
+  },
+  {
+    "id": 4,
+    "nombre": "Chaqueta",
+    "precio": 180000,
+    "stock": 25
+  },
+  {
+    "id": 5,
+    "nombre": "Gorra",
+    "precio": 30000,
+    "stock": 60
+  },
+  {
+    "id": 6,
+    "nombre": "Bufanda",
+    "precio": 25000,
+    "stock": 35
+  },
+  {
+    "id": 7,
+    "nombre": "Guantes",
+    "precio": 35000,
+    "stock": 20
+  },
+  {
+    "id": 8,
+    "nombre": "Calcetines",
+    "precio": 10000,
+    "stock": 100
+  },
+  {
+    "id": 9,
+    "nombre": "Mochila",
+    "precio": 90000,
+    "stock": 15
+  },
+  {
+    "id": 10,
+    "nombre": "Cinturón",
+    "precio": 40000,
+    "stock": 50
+  },
+  {
+    "id": 11,
+    "nombre": "Reloj",
+    "precio": 250000,
+    "stock": 10
+  },
+  {
+    "id": 12,
+    "nombre": "Gafas de sol",
+    "precio": 120000,
+    "stock": 18
+  },
+  {
+    "id": 13,
+    "nombre": "Camiseta negra",
+    "precio": 27000,
+    "stock": 40
+  },
+  {
+    "id": 14,
+    "nombre": "Camiseta negra",
+    "precio": 27000,
+    "stock": 40
+  },
+  {
+    "id": 15,
+    "nombre": "Camiseta negra",
+    "precio": 27000,
+    "stock": 40
+  }
+]
