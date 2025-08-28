@@ -76,18 +76,6 @@
     "nombre": "Camiseta negra",
     "precio": 27000,
     "stock": 40
-  },
-  {
-    "id": 14,
-    "nombre": "Camiseta negra",
-    "precio": 27000,
-    "stock": 40
-  },
-  {
-    "id": 15,
-    "nombre": "Camisa san Juan",
-    "precio": 20000,
-    "stock": 10
   }
  
 ]
